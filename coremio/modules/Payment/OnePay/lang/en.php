@@ -1,0 +1,20 @@
+<?php
+return [
+    'name'                => '01Pay — crypto',
+    'invoice-name'        => 'Crypto (USDT, BTC, ETH and more)',
+    'description'         => 'USDT, USDC, BTC, ETH, TON, SOL and more. The client picks the coin on the 01Pay page.',
+    'base-url'            => '01Pay address',
+    'base-url-desc'       => 'https://app.01pay.io',
+    'api-key'             => 'API key',
+    'api-key-desc'        => '01Pay dashboard → API keys. Scopes: "Create invoices" and "Read invoices" only.',
+    'webhook-secret'      => 'Webhook secret',
+    'webhook-secret-desc' => '01Pay dashboard → Webhooks → signing secret. For a test key, the secret shown with that key.',
+    'usd-rate'            => 'USD per 1 unit of currency',
+    'usd-rate-desc'       => 'Only if payments do not reach this module in USD, for example 0.03 for TRY. Or set the module to convert payments to USD.',
+    'order-prefix'        => 'Order id prefix',
+    'order-prefix-desc'   => 'Use a different one in every system on the same 01Pay account.',
+    'pay-button'          => 'Pay with crypto',
+    'received'            => 'The payment has been received.',
+    'start-failed'        => 'Crypto payments are unavailable right now. Please try again in a minute.',
+    'waiting'             => 'The payment is not confirmed yet. The invoice is updated by itself as soon as the network confirms the transfer.',
+];

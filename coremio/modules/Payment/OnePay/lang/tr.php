@@ -1,0 +1,20 @@
+<?php
+return [
+    'name'                => '01Pay — kripto',
+    'invoice-name'        => 'Kripto (USDT, BTC, ETH ve diğerleri)',
+    'description'         => 'USDT, USDC, BTC, ETH, TON, SOL ve diğerleri. Müşteri coini 01Pay sayfasında seçer.',
+    'base-url'            => '01Pay adresi',
+    'base-url-desc'       => 'https://app.01pay.io',
+    'api-key'             => 'API anahtarı',
+    'api-key-desc'        => '01Pay paneli → API keys. Yalnızca "Create invoices" ve "Read invoices" izinleri.',
+    'webhook-secret'      => 'Webhook gizli anahtarı',
+    'webhook-secret-desc' => '01Pay paneli → Webhooks → signing secret. Test anahtarı için, o anahtarla birlikte gösterilen gizli anahtar.',
+    'usd-rate'            => '1 birim para biriminin USD karşılığı',
+    'usd-rate-desc'       => 'Yalnızca ödemeler bu modüle USD olarak gelmiyorsa, örneğin TRY için 0.03. Ya da modülde ödemeleri USD\'ye çevirmeyi seçin.',
+    'order-prefix'        => 'Sipariş no ön eki',
+    'order-prefix-desc'   => 'Aynı 01Pay hesabını kullanan her sistemde farklı olsun.',
+    'pay-button'          => 'Kripto ile öde',
+    'received'            => 'Ödeme alındı.',
+    'start-failed'        => 'Kripto ödemeler şu anda kullanılamıyor. Lütfen bir dakika sonra tekrar deneyin.',
+    'waiting'             => 'Ödeme henüz onaylanmadı. Ağ transferi onaylar onaylamaz fatura kendiliğinden güncellenir.',
+];
