@@ -46,10 +46,15 @@ class OnePay extends PaymentGatewayModule
 
     public function config_fields()
     {
+        // A new installation gets a prefix of its own: a reinstalled system, or another one on the same account, repeats the numbers.
+        $prefix = $this->opt('order_prefix', 'wise-');
+        if ($prefix === 'wise-' && $this->opt('api_key') === '') {
+            $prefix = 'wise-' . bin2hex(random_bytes(3)) . '-';
+        }
         $out = [];
         foreach (['base_url' => ['text', OnePay_Order::URL], 'api_key' => ['password', ''], 'webhook_secret' => ['password', ''], 'usd_rate' => ['text', ''], 'order_prefix' => ['text', 'wise-']] as $k => $d) {
             $t = str_replace('_', '-', $k);
-            $out[$k] = ['name' => $this->text($t), 'description' => $this->text($t . '-desc'), 'type' => $d[0], 'value' => $this->opt($k, $d[1])];
+            $out[$k] = ['name' => $this->text($t), 'description' => $this->text($t . '-desc'), 'type' => $d[0], 'value' => $k === 'order_prefix' ? $prefix : $this->opt($k, $d[1])];
         }
 
         return $out;
