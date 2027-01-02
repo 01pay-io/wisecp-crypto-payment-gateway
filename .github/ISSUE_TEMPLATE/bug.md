@@ -3,7 +3,7 @@ name: Bug
 about: Something does not work
 ---
 
-**Versions** (WISECP, PHP, this module: 1.6.1)
+**Versions** (WISECP, PHP, this module: 1.7.0)
 
 **What happens, and what you expected**
 

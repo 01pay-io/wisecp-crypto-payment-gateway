@@ -10,7 +10,7 @@ return [
     'webhook-secret'      => 'Webhook secret',
     'webhook-secret-desc' => '01Pay dashboard → Webhooks → signing secret. For a test key, the secret shown with that key.',
     'usd-rate'            => 'USD per 1 unit of currency',
-    'usd-rate-desc'       => 'Only if payments do not reach this module in USD, for example 0.03 for TRY. Or set the module to convert payments to USD.',
+    'usd-rate-desc'       => 'Leave empty: 01Pay converts your prices itself at the current rate. Enter a number only to use your own rate, for example 0.03 for TRY.',
     'order-prefix'        => 'Order id prefix',
     'order-prefix-desc'   => 'Use a different one in every system on the same 01Pay account.',
     'pay-button'          => 'Pay with crypto',

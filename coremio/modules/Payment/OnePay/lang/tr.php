@@ -10,7 +10,7 @@ return [
     'webhook-secret'      => 'Webhook gizli anahtarı',
     'webhook-secret-desc' => '01Pay paneli → Webhooks → signing secret. Test anahtarı için, o anahtarla birlikte gösterilen gizli anahtar.',
     'usd-rate'            => '1 birim para biriminin USD karşılığı',
-    'usd-rate-desc'       => 'Yalnızca ödemeler bu modüle USD olarak gelmiyorsa, örneğin TRY için 0.03. Ya da modülde ödemeleri USD\'ye çevirmeyi seçin.',
+    'usd-rate-desc'       => 'Boş bırakın: 01Pay fiyatlarınızı güncel kurdan kendisi çevirir. Yalnızca kendi kurunuzu kullanmak istiyorsanız sayı girin, örneğin TRY için 0.03.',
     'order-prefix'        => 'Sipariş no ön eki',
     'order-prefix-desc'   => 'Aynı 01Pay hesabını kullanan her sistemde farklı olsun.',
     'pay-button'          => 'Kripto ile öde',

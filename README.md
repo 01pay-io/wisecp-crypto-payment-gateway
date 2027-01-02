@@ -9,7 +9,7 @@ A payment module for WISECP billing. Hosting clients pay invoices in USDT, Bitco
 | | |
 |---|---|
 | Works with | WISECP, PHP 7.4+ |
-| Version | 1.6.1 |
+| Version | 1.7.0 |
 | Coins | USDT, USDC, BTC, ETH, SOL, BNB, TRX, LTC, DOGE and others on 24 networks |
 | Fee | 0.4% of each credited payment, no monthly cost |
 | Chargebacks | None: a confirmed crypto transfer cannot be reversed |
@@ -41,7 +41,9 @@ You need three things from the [01Pay dashboard](https://app.01pay.io):
 
 ## Store currency
 
-If your prices are not in dollars, enter the rate in the settings: how many dollars one unit of your currency is worth, for example `1.08` for the euro. Without a rate the payment does not open, so a customer never pays a wrong amount.
+Prices may be in euros, zlotys, liras and more than 130 other currencies. Leave the rate field empty: 01Pay converts the order at the current rate, and the buyer sees your price and the exact amount in the coin.
+
+To use your own rate, enter how many dollars one unit of your currency is worth, for example `1.08` for the euro. You also need it for a currency that is not in the [list](https://01pay.io/docs/#currencies).
 
 ## Good to know
 
@@ -86,7 +88,7 @@ A client coming back to the site proves nothing, so the module does not rely on 
 
 ### Can I take payments if my prices are in lira?
 
-Yes. Enter the lira to dollar rate in the settings and update it when it changes.
+Yes. Leave the rate field empty, and 01Pay converts the liras at the current rate.
 
 ### What if the client pays less?
 

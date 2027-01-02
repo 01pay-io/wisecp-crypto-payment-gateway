@@ -79,14 +79,14 @@ class OnePay extends PaymentGatewayModule
     /** The checkout of this payment. The API returns the same one for the same order id, with its present status. */
     private function checkout($id, $total, $currency)
     {
-        $usd = OnePay_Order::usd($total, $currency, $this->opt('usd_rate'));
-        if ($usd === null) {
-            throw new RuntimeException('No USD rate for ' . $currency . '.');
+        $price = OnePay_Order::price($total, $currency, $this->opt('usd_rate'));
+        if ($price === null) {
+            throw new RuntimeException('No rate for ' . $currency . '.');
         }
         // The callback runs without a session: the checkout, its amount and currency travel in the address, signed.
         $q = $this->sealed($id, $total, $currency);
 
-        return OnePay_Order::open($this->api(), $this->opt('order_prefix', 'wise-'), $id, $total, $usd, [
+        return OnePay_Order::open($this->api(), $this->opt('order_prefix', 'wise-'), $id, $total, $price, [
             'description' => 'Payment #' . $id,
             'success_url' => $this->link($this->links['callback'], $q + ['back' => 1]),
             'cancel_url' => $this->link($this->links['callback'], $q + ['back' => 1]),
